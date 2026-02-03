@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ADEC Pathways & Job Quality — Student + Alumni Survey (Infographic)</title>
+<style>
+  :root {
+    --cp-navy: #2C3E50;
+    --jff-teal: #29BB9C;
+    --ink: #0f172a;
+    --muted: #475569;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --line: #e2e8f0;
+    --shadow: 0 10px 30px rgba(2,6,23,.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    color: var(--ink); background: linear-gradient(180deg, #ffffff 0%, var(--bg) 60%, #ffffff 100%);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 28px 18px 60px; }
+  .hero {
+    background: radial-gradient(1200px 500px at 10% 0%, rgba(41,187,156,.18), transparent 55%),
+                radial-gradient(900px 450px at 90% 10%, rgba(44,62,80,.16), transparent 50%),
+                linear-gradient(135deg, #ffffff, #ffffff);
+    border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow);
+    padding: 26px 24px; overflow: hidden;
+  }
+  .topline { display:flex; align-items:center; justify-content:space-between; gap: 14px; flex-wrap: wrap; }
+  .brand {
+    display:flex; align-items:center; gap: 10px; font-weight: 700; letter-spacing: .2px;
+  }
+  .pill {
+    display:inline-flex; align-items:center; gap: 8px; padding: 8px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: rgba(255,255,255,.75);
+    color: var(--muted); font-size: 13px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 999px; background: var(--jff-teal); box-shadow: 0 0 0 4px rgba(41,187,156,.18); }
+  h1 { margin: 14px 0 6px; font-size: 34px; line-height: 1.1; }
+  .sub { margin: 0; color: var(--muted); font-size: 15px; max-width: 78ch; }
+  .grid {
+    margin-top: 18px;
+    display:grid; grid-template-columns: 1.2fr .8fr; gap: 14px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+    padding: 18px 18px;
+  }
+  .card h2 { margin: 0 0 10px; font-size: 16px; letter-spacing:.2px; }
+  .meta { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 10px; }
+  .kpi {
+    border: 1px solid var(--line); border-radius: 16px; padding: 12px 12px; background: #fff;
+  }
+  .kpi .label { color: var(--muted); font-size: 12px; }
+  .kpi .value { font-weight: 800; font-size: 22px; margin-top: 2px; color: var(--cp-navy); }
+  .kpi .note { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .section {
+    margin-top: 16px;
+    display:grid; grid-template-columns: 1fr 1fr; gap: 14px;
+  }
+  .barrow { display:grid; grid-template-columns: 220px 1fr 70px; gap: 10px; align-items:center; margin: 10px 0; }
+  .barlabel { font-size: 13px; color: var(--ink); }
+  .barwrap { height: 10px; background: #e9eef5; border-radius: 999px; overflow:hidden; border: 1px solid rgba(44,62,80,.08); }
+  .bar { height: 100%; background: linear-gradient(90deg, var(--jff-teal), rgba(41,187,156,.65)); border-radius: 999px; }
+  .barval { text-align:right; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+  .callouts { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; margin-top: 10px; }
+  .callout {
+    border: 1px solid var(--line); border-radius: 16px; padding: 12px 12px; background: #fff;
+  }
+  .callout .title { font-weight: 800; color: var(--cp-navy); font-size: 14px; }
+  .callout .desc { color: var(--muted); font-size: 12.5px; margin-top: 4px; line-height: 1.35; }
+  .tag {
+    display:inline-flex; align-items:center; gap: 6px; font-size: 12px; color: var(--muted);
+    padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: rgba(41,187,156,.06);
+  }
+  .footer {
+    margin-top: 16px; color: var(--muted); font-size: 12px; line-height: 1.4;
+    border-top: 1px dashed var(--line); padding-top: 14px;
+  }
+  .small { font-size: 12px; color: var(--muted); }
+  .twoCol { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 920px) {
+    .grid, .section, .twoCol { grid-template-columns: 1fr; }
+    .meta { grid-template-columns: 1fr; }
+    .barrow { grid-template-columns: 1fr; }
+    .barval { text-align:left; }
+    .callouts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="topline">
+        <div class="brand">
+          <span class="dot"></span>
+          <span>College Pulse × Jobs for the Future (JFF)</span>
+        </div>
+        <div class="pill">
+          <span class="tag">ADEC workforce development</span>
+          <span class="tag">students + alumni</span>
+          <span class="tag">n=1,000</span>
+        </div>
+      </div>
+      <h1>ADEC Pathways, Program Alignment, and Job Quality</h1>
+      <p class="sub">
+        How students and alumni in architecture, design, engineering, construction, and urban planning (ADEC) describe program-to-work alignment,
+        key barriers, and the job quality factors that shape satisfaction and retention.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>How well do programs prepare students for the ADEC workforce?</h2>
+          <div class="meta">
+            <div class="kpi">
+              <div class="label">Average workforce-prep rating (0–10)</div>
+              <div class="value">5.72</div>
+              <div class="note">Median: 6</div>
+            </div>
+            <div class="kpi">
+              <div class="label">Participated in career-prep services</div>
+              <div class="value">45.3%</div>
+              <div class="note">No: 42.5% · Unsure: 12.2%</div>
+            </div>
+            <div class="kpi">
+              <div class="label">Work-based learning available on campus</div>
+              <div class="value">50.4%</div>
+              <div class="note">Mentorship available: 24.2%</div>
+            </div>
+          </div>
+
+          <div class="callouts">
+            <div class="callout">
+              <div class="title">Most valuable guidance</div>
+              <div class="desc">
+                Top sources students point to when making progress toward career goals:
+                <ul class="small">
+                  <li>Family;friends;or peers (30.0%)</li>
+                  <li>A faculty member;advisor;or coach at my college or university (28.3%)</li>
+                  <li>A website or software tool provided by my college or university (15.1%)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout">
+              <div class="title">Equity lens</div>
+              <div class="desc">
+                Program-to-work alignment differs across groups:
+                <ul class="small">
+                  <li>Workforce-prep rating: male 6.19 vs female 5.42 (gap +0.77)</li>
+                  <li>Undergrad 5.84 vs alumni 5.22 (gap +0.62)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout">
+              <div class="title">Career services participation gap</div>
+              <div class="desc">
+                Participation varies by race (among groups with ≥50 respondents):
+                <ul class="small">
+                  <li>Highest: black or african-american (62.8%)</li>
+                  <li>Lowest: hispanic/latino (44.4%)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>What’s included in ADEC programs?</h2>
+          <div class="small">Percent selecting each program component (select-all-that-apply).</div>
+          
+        <div class="barrow">
+          <div class="barlabel">Hands-on/project-based learning</div>
+          <div class="barwrap">
+            <div class="bar" style="width:49.3%"></div>
+          </div>
+          <div class="barval">49.3%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Assignments relevant to career goals</div>
+          <div class="barwrap">
+            <div class="bar" style="width:42.3%"></div>
+          </div>
+          <div class="barval">42.3%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Access to academic support (tutoring/learning center;office hours)</div>
+          <div class="barwrap">
+            <div class="bar" style="width:40.4%"></div>
+          </div>
+          <div class="barval">40.4%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Student organizations/events related to my field of interest</div>
+          <div class="barwrap">
+            <div class="bar" style="width:33.2%"></div>
+          </div>
+          <div class="barval">33.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Guest or expert speakers in the field</div>
+          <div class="barwrap">
+            <div class="bar" style="width:32.5%"></div>
+          </div>
+          <div class="barval">32.5%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Integration of emerging technologies (AI;new software/systems)</div>
+          <div class="barwrap">
+            <div class="bar" style="width:29.1%"></div>
+          </div>
+          <div class="barval">29.1%</div>
+        </div>
+        
+          <div class="footer">
+            Notably, only <b>16.9%</b> report a <b>required internship/co-op</b> as part of their program (select-all-that-apply).
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="card">
+        <h2>Top barriers inside programs</h2>
+        <div class="small">Highest-frequency challenges (select-all-that-apply).</div>
+        
+        <div class="barrow">
+          <div class="barlabel">Time commitment or workload required</div>
+          <div class="barwrap">
+            <div class="bar" style="width:36.5%"></div>
+          </div>
+          <div class="barval">36.5%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Financial costs of program equipment/materials</div>
+          <div class="barwrap">
+            <div class="bar" style="width:33.2%"></div>
+          </div>
+          <div class="barval">33.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Prerequisite courses</div>
+          <div class="barwrap">
+            <div class="bar" style="width:27.6%"></div>
+          </div>
+          <div class="barval">27.6%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Difficulty of courses</div>
+          <div class="barwrap">
+            <div class="bar" style="width:25.2%"></div>
+          </div>
+          <div class="barval">25.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Program competitiveness (had to apply and be accepted)</div>
+          <div class="barwrap">
+            <div class="bar" style="width:19.5%"></div>
+          </div>
+          <div class="barval">19.5%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Limited access to technology or required software</div>
+          <div class="barwrap">
+            <div class="bar" style="width:16.2%"></div>
+          </div>
+          <div class="barval">16.2%</div>
+        </div>
+        
+        <div class="footer">
+          One consistent pattern: financial costs of equipment/materials appear more frequently among female students (36%) than male students (31%).
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Alumni pathway: employment & barriers to entering ADEC</h2>
+        <div class="small">Asked of alumni respondents only (n=175).</div>
+        <div class="meta" style="margin-top:12px;">
+          <div class="kpi">
+            <div class="label">Employed in ADEC field</div>
+            <div class="value">19.4%</div>
+            <div class="note">34 of 175</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Employed in another field</div>
+            <div class="value">50.3%</div>
+            <div class="note">88 of 175</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Not employed</div>
+            <div class="value">30.3%</div>
+            <div class="note">53 of 175</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;" class="small">
+          Among alumni <b>not</b> currently in an ADEC role (n=141), the most common reasons are:
+        </div>
+        
+        <div class="barrow">
+          <div class="barlabel">Still looking for a role in architecture;design;engineering;construction;or urban planning</div>
+          <div class="barwrap">
+            <div class="bar" style="width:26.2%"></div>
+          </div>
+          <div class="barval">26.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">I applied to multiple positions;but gave up after not landing a role</div>
+          <div class="barwrap">
+            <div class="bar" style="width:22.7%"></div>
+          </div>
+          <div class="barval">22.7%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Switched fields by choice</div>
+          <div class="barwrap">
+            <div class="bar" style="width:22.0%"></div>
+          </div>
+          <div class="barval">22.0%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">I’m not currently looking for employment</div>
+          <div class="barwrap">
+            <div class="bar" style="width:14.2%"></div>
+          </div>
+          <div class="barval">14.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Other (please specify)</div>
+          <div class="barwrap">
+            <div class="bar" style="width:12.1%"></div>
+          </div>
+          <div class="barval">12.1%</div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="card">
+        <h2>Job quality: what drives satisfaction?</h2>
+        <div class="small">Percent “somewhat” or “very” satisfied among employed respondents (n=122).</div>
+        
+        <div class="barrow">
+          <div class="barlabel">Attention to my safety</div>
+          <div class="barwrap">
+            <div class="bar" style="width:89.3%"></div>
+          </div>
+          <div class="barval">89.3%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Working hours   ability to accommodate personal family needs</div>
+          <div class="barwrap">
+            <div class="bar" style="width:82.8%"></div>
+          </div>
+          <div class="barval">82.8%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Supportiveness of my mental health and well being</div>
+          <div class="barwrap">
+            <div class="bar" style="width:77.9%"></div>
+          </div>
+          <div class="barval">77.9%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Opportunity for advancement   skill development</div>
+          <div class="barwrap">
+            <div class="bar" style="width:74.6%"></div>
+          </div>
+          <div class="barval">74.6%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Ability to contribute ideas to improve my workplace</div>
+          <div class="barwrap">
+            <div class="bar" style="width:74.6%"></div>
+          </div>
+          <div class="barval">74.6%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Wages and benefits</div>
+          <div class="barwrap">
+            <div class="bar" style="width:64.8%"></div>
+          </div>
+          <div class="barval">64.8%</div>
+        </div>
+        
+        <div class="footer">
+          The biggest pressure point is <b>wages & benefits</b> (64.8% satisfied), while <b>safety</b> is strongest (89.3% satisfied).
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Retention: what determines whether people stay?</h2>
+        <div class="small">Top factors shaping longer-term commitment (select-all-that-apply; n=122).</div>
+        
+        <div class="barrow">
+          <div class="barlabel">Pay and benefits</div>
+          <div class="barwrap">
+            <div class="bar" style="width:80.3%"></div>
+          </div>
+          <div class="barval">80.3%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Opportunity for career advancement or promotion</div>
+          <div class="barwrap">
+            <div class="bar" style="width:67.2%"></div>
+          </div>
+          <div class="barval">67.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Long-term job stability</div>
+          <div class="barwrap">
+            <div class="bar" style="width:58.2%"></div>
+          </div>
+          <div class="barval">58.2%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Flexible work conditions to accommodate personal/family needs</div>
+          <div class="barwrap">
+            <div class="bar" style="width:52.5%"></div>
+          </div>
+          <div class="barval">52.5%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Supportive and respectful workplace culture</div>
+          <div class="barwrap">
+            <div class="bar" style="width:48.4%"></div>
+          </div>
+          <div class="barval">48.4%</div>
+        </div>
+        
+
+        <div class="barrow">
+          <div class="barlabel">Feeling heard and having influence in the workplace</div>
+          <div class="barwrap">
+            <div class="bar" style="width:41.8%"></div>
+          </div>
+          <div class="barval">41.8%</div>
+        </div>
+        
+        <div class="footer">
+          Takeaway: retention is strongly tied to <b>compensation</b>, <b>advancement pathways</b>, and <b>stability</b>—plus flexibility and culture.
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>Implications & strategies for ADEC workforce development</h2>
+      <div class="twoCol">
+        <div>
+          <div class="tag" style="margin-bottom:10px;">For educators & program administrators</div>
+          <ul>
+            <li><b>Reduce cost barriers</b>: expand equipment/materials lending, software access, and emergency aid—especially where costs show up disproportionately.</li>
+            <li><b>Make work-based learning more systematic</b>: scale internship/co-op pipelines (only 16.9% report required internships) and embed employer projects.</li>
+            <li><b>Broaden mentorship reach</b>: mentorship availability is 24.2%—strengthen alumni/professional networks and structured mentoring.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="tag" style="margin-bottom:10px;">For employers & policymakers</div>
+          <ul>
+            <li><b>Focus on job quality</b>: wages/benefits are the lowest satisfaction dimension; pair pay improvements with advancement ladders and skill development.</li>
+            <li><b>Increase stability and flexibility</b>: stability and flexible work conditions are frequent “stay” factors—use predictable scheduling, clear expectations, and supportive policies.</li>
+            <li><b>Close equity gaps in access</b>: career services participation ranges from 44.4% to 62.8% across major race groups—target outreach and navigation support.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer">
+        <b>Notes:</b> This HTML infographic is generated from the provided dataset (n=1,000). The dataset includes gender, race (grouped), and student type demographics.
+        A first-generation status field was not present in this file, so first-gen cuts are not shown here.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
